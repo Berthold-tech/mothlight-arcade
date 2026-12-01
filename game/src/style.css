@@ -1,0 +1,33 @@
+/* Mothlight: the page holds one canvas, centred on a dark garden backdrop. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #070a1a;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  display: block;
+  width: min(100vw, 177.78vh);
+  height: min(100vh, 56.25vw);
+  touch-action: none;
+  cursor: crosshair;
+  background: #0b1026;
+  outline: none;
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
